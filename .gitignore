@@ -6,3 +6,4 @@ ios/build/
 *.keystore
 key.properties
 .DS_Store
+Thumbs.db
