@@ -1,0 +1,8 @@
+﻿node_modules/
+android/app/build/
+ios/build/
+.expo/
+.env
+*.keystore
+key.properties
+.DS_Store
